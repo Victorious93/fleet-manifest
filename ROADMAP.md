@@ -1,10 +1,22 @@
 # Victorious Fleet — APK / Status Roadmap
 
-**As of:** October 27, 2026 (America/New_York)  
+**Fleet matrix as of:** October 27, 2026 (America/New_York)  
 **Owner:** Fleet Orchestrator (status docs for this repo)  
 **Audience:** Claude Code, Cursor bots, and any agent reading the fleet
 
 This document is **status and planning** only. The live APK update feed remains [`fleet-manifest.json`](./fleet-manifest.json) on GitHub Pages. Do not treat rows here as installable until Don reports phone results.
+
+## VictorSMS photo sharing
+
+**November 29, 2026 · Android phone verification pending.** The owner chooses which folders a conversation can use. A photo inside a folder with a SEND grant can be handed to VictorSMS as a carrier MMS draft for owner review. Revoking one folder must block fresh requests for that folder while the conversation retains access to its other approved folders.
+
+| Component | Implementation and evidence |
+| --- | --- |
+| DroidCommand-AI | The owner selects the conversation and folder, verifies the recipient, and grants SEND. The sender checks the grant again before handing over a bounded copy (up to 128 KiB). [Conversation picker #369](https://github.com/Victorious93/droidcommand-AI/pull/369) · [Scoped sender #376](https://github.com/Victorious93/droidcommand-AI/pull/376) · [Passing CI](https://github.com/Victorious93/droidcommand-AI/actions/runs/46305547283) |
+| VictorSMS | The paired receiver resolves the recipient and queues the attachment for explicit review. [Reviewed MMS receiver #49](https://github.com/Victorious93/victorsms/pull/49) · [Passing Android CI](https://github.com/Victorious93/victorsms/actions/runs/46299134618) · [Attachment preview #50](https://github.com/Victorious93/victorsms/pull/50) |
+| File-Manager | Its Android share receiver copies an incoming item to a destination the owner picks. The scoped MMS route above uses DroidCommand-AI’s Android picker grant directly. [Share receiver #73](https://github.com/Victorious93/File-Manager/pull/73) · [Passing CI](https://github.com/Victorious93/File-Manager/actions/runs/46207363954) |
+
+**Next check:** On a phone, allow folders A and B for one conversation, verify an ungranted folder and a second conversation are refused, then revoke A and confirm only B can produce a new review draft. Record the tested builds and observed results in [fleet acceptance issue #15](https://github.com/Victorious93/fleet-manifest/issues/15). The [DroidCommand-AI emulator run](https://github.com/Victorious93/droidcommand-AI/actions/runs/46305547244) covered app launch. Physical handoff and carrier delivery remain unverified.
 
 ## Monorepo
 

@@ -1,6 +1,6 @@
 # Public fleet Android apps polled by update-manifest.yml (Victorious93/fleet-manifest).
-# Private apps (VictoryPed, victormodem, Ebook-Of-Secrets, Wordpress-Client-Pages) need a PAT
-# to poll. victorsms / victorlaunch / victorspoof are now PUBLIC and can be added when desired.
+# Private apps (VictoryPed, victormodem, Ebook-Of-Secrets, Wordpress-Client-Pages,
+# VictorMindMap) need a PAT to poll. victorsms / victorlaunch / victorspoof are now PUBLIC and can be added when desired.
 # VictorLink64 is intentionally not part of this fleet index.
 # victortaskbar / victortrade have no APK releases yet — omit until they ship one.
 #
@@ -94,3 +94,10 @@ apps:
 
   # victortaskbar (com.victorious.taskbar) has an MVP scaffold + logo on main but no APK release yet — not polled until it ships an APK.
   # victortrade (com.victorious.trade) is PRIVATE and initial-commit only — not polled (needs PAT + APK release).
+
+  - id: victormindmap
+    name: VictorMindMap
+    repo: Victorious93/VictorMindMap
+    applicationId: com.victorious.mindmap
+    pinnedCertSha256: []   # private repo; fill only after a real, stable release pin exists — do not invent
+    asset_globs: ["*.apk"]

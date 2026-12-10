@@ -101,3 +101,22 @@ apps:
     applicationId: com.victorious.mindmap
     pinnedCertSha256: []   # private repo; fill only after a real, stable release pin exists — do not invent
     asset_globs: ["*.apk"]
+
+# ---------------------------------------------------------------------------
+# VictorSuite companions (NOT polled). Documented only; intentionally NOT in the
+# `apps:` list above, which update-manifest.yml polls for GitHub Releases.
+# These seven optional Termux companion forks are owned by VictorSuite. None is
+# required by VictorSuite. Checked Dec 10, 2026: public forks, 0 GitHub Releases
+# each, so polling them would only add "omit ... no releases" log lines.
+# Add one to `apps:` only after it ships a GitHub Release with an APK.
+# Source: Victorious93/VictorSuite docs/COMPANION_ECOSYSTEM.md
+#
+#   Companion     Repo                          Package id        Built into VictorSuite
+#   VictorX11     Victorious93/VictorX11        com.termux.x11    no
+#   VictorGUI     Victorious93/VictorGUI        com.termux.gui    no
+#   VictorFloat   Victorious93/VictorFloat      com.termux.window no
+#   VictorWidget  Victorious93/VictorWidget     com.termux.widget yes (standalone optional)
+#   VictorBoot    Victorious93/VictorBoot       com.termux.boot   yes (standalone optional)
+#   VictorStyling Victorious93/VictorStyling    com.termux.styling yes (standalone optional)
+#   VictorAPI     Victorious93/VictorAPI        com.termux.api    yes (standalone optional)
+# ---------------------------------------------------------------------------

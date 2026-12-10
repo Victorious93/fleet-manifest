@@ -77,6 +77,20 @@ Current Gradle / pairing id: **`ai.victorious.filemanager`** (rename from `ai.vi
 
 VictorLink64 is not part of this fleet index.
 
+## VictorSuite companions (not polled)
+
+[VictorSuite](https://github.com/Victorious93/VictorSuite) can work with seven optional companion apps, which are Victorious forks of the Termux plugin apps. **None of them is required.** They are listed here for visibility only. They are **not** in the polled `apps:` list in [`apps.yml`](apps.yml) and do not appear in `fleet-manifest.json`, because none of them has a GitHub Release yet. Details: [VictorSuite companion ecosystem](https://github.com/Victorious93/VictorSuite/blob/main/docs/COMPANION_ECOSYSTEM.md).
+
+| Companion | Package id | Built into VictorSuite | Status |
+|:--|:--|:--|:--|
+| [VictorX11](https://github.com/Victorious93/VictorX11) | `com.termux.x11` | No | public fork; no GitHub Release; not device-tested |
+| [VictorGUI](https://github.com/Victorious93/VictorGUI) | `com.termux.gui` | No | public fork; no GitHub Release; not device-tested |
+| [VictorFloat](https://github.com/Victorious93/VictorFloat) | `com.termux.window` | No | public fork; no GitHub Release; not device-tested |
+| [VictorWidget](https://github.com/Victorious93/VictorWidget) | `com.termux.widget` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorBoot](https://github.com/Victorious93/VictorBoot) | `com.termux.boot` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorStyling](https://github.com/Victorious93/VictorStyling) | `com.termux.styling` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorAPI](https://github.com/Victorious93/VictorAPI) | `com.termux.api` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+
 ## Use it
 
 Read the live feed at the URL above (or the raw fallback). Clients must apply the trust model before trusting any entry. Feed updates are committed automatically by the `update-manifest` workflow, so edit `apps.yml` (not `fleet-manifest.json`) to change which apps are covered.

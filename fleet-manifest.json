@@ -145,20 +145,20 @@
     {
       "id": "file-manager",
       "name": "VictorFiles / File-Manager",
-      "repo": "Victorious93/File-Manager",
+      "repo": "Victorious93/VictorFiles",
       "applicationId": "ai.victorious.filemanager.debug",
       "versionName": "0.1.1-debug",
       "versionCode": 2,
       "debugBuild": true,
       "buildType": "debug",
       "releaseTag": "v0.1.2",
-      "releaseNotesUrl": "https://github.com/Victorious93/File-Manager/releases/tag/v0.1.2",
+      "releaseNotesUrl": "https://github.com/Victorious93/VictorFiles/releases/tag/v0.1.2",
       "publishedAt": "2026-10-31T03:07:12Z",
       "certSha256": "8C:1F:E3:C9:E5:34:F2:71:05:C0:68:8F:45:28:D7:7E:47:11:AE:0A:79:DD:08:D1:E8:59:30:B9:E9:48:85:F2",
       "assets": [
         {
           "abi": "universal",
-          "url": "https://github.com/Victorious93/File-Manager/releases/download/v0.1.2/app-debug.apk",
+          "url": "https://github.com/Victorious93/VictorFiles/releases/download/v0.1.2/app-debug.apk",
           "sizeBytes": 53863740,
           "sha256": "11f002482269eb32f7ef44fe54ce7498f1dcb800ec4c8544836d1f315e364c75"
         }

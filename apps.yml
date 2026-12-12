@@ -46,7 +46,7 @@ apps:
 
   - id: file-manager
     name: VictorFiles / File-Manager
-    repo: Victorious93/File-Manager
+    repo: Victorious93/VictorFiles
     # Rename to ai.victorious.filemanager LANDED (PR #23 merged; app/build.gradle.kts confirms). Oct 27 sync.
     applicationId: ai.victorious.filemanager
     pinnedCertSha256: []

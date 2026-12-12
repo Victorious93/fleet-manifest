@@ -71,7 +71,7 @@ Private apps (VictoryPed, victormodem, etc.) are not covered ($0 public Actions 
 
 ## File-Manager applicationId
 
-Current Gradle / pairing id: **`ai.victorious.filemanager`** (rename from `ai.victorious.victorfiles` **landed** — [PR #23](https://github.com/Victorious93/File-Manager/pull/23) merged; confirmed in `app/build.gradle.kts`). `apps.yml` reflects the new id.
+Current Gradle / pairing id: **`ai.victorious.filemanager`** (rename from `ai.victorious.victorfiles` **landed** — [PR #23](https://github.com/Victorious93/VictorFiles/pull/23) merged; confirmed in `app/build.gradle.kts`). `apps.yml` reflects the new id.
 
 ## Out of scope
 

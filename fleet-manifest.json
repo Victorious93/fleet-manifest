@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T14:38:47Z",
+  "generatedAt": "2026-12-13T16:29:01Z",
   "apps": [
     {
       "id": "droidcommand-ai",
@@ -227,6 +227,172 @@
           "url": "https://github.com/Victorious93/victormango/releases/download/v0.1.0-debug/app-debug.apk",
           "sizeBytes": 17456221,
           "sha256": "9f5e918c6e38ba114c9df0391cd80dc438b95314a597f23d4324d17118ffaa05"
+        }
+      ]
+    },
+    {
+      "id": "victorsms",
+      "name": "VictorSMS",
+      "repo": "Victorious93/victorsms",
+      "applicationId": "com.victorious.sms",
+      "versionName": "0.4.0",
+      "versionCode": 400,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.4.0",
+      "releaseNotesUrl": "https://github.com/Victorious93/victorsms/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-03T21:05:30Z",
+      "certSha256": "BA:81:F5:C7:6E:2C:59:04:E8:A0:E5:0C:80:67:A2:A1:6C:23:14:86:2F:13:DA:7F:49:67:94:8A:53:E7:D1:7A",
+      "assets": [
+        {
+          "abi": "arm64-v8a",
+          "url": "https://github.com/Victorious93/victorsms/releases/download/v0.4.0/app-standard-arm64-v8a-debug.apk",
+          "sizeBytes": 95366869,
+          "sha256": "05fd90f2b43450027bf966d682779c56e355abebcfcd09a794c3dc9a67ffb1b2"
+        },
+        {
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/Victorious93/victorsms/releases/download/v0.4.0/app-standard-armeabi-v7a-debug.apk",
+          "sizeBytes": 68410107,
+          "sha256": "e03b96932c6892427d4c51ca35924788b3442477b323a09ee92a68970e9d1f97"
+        },
+        {
+          "abi": "x86_64",
+          "url": "https://github.com/Victorious93/victorsms/releases/download/v0.4.0/app-standard-x86_64-debug.apk",
+          "sizeBytes": 101283366,
+          "sha256": "3893c8fed66367ab602742b3100bc99c1e3f4a812961de760b45291222503525"
+        }
+      ]
+    },
+    {
+      "id": "victorlaunch",
+      "name": "VictorLaunch",
+      "repo": "Victorious93/victorlaunch",
+      "applicationId": "com.victorious.launch",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "debug-latest",
+      "releaseNotesUrl": "https://github.com/Victorious93/victorlaunch/releases/tag/debug-latest",
+      "publishedAt": "2026-12-13T00:03:30Z",
+      "certSha256": "B9:9A:AF:E2:C1:41:8B:5D:64:AA:0D:4B:AC:61:FC:F7:A7:BA:81:44:35:E0:EF:89:E8:AA:55:BE:56:4E:4A:69",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/victorlaunch/releases/download/debug-latest/app-debug.apk",
+          "sizeBytes": 20863163,
+          "sha256": "9469ffb1935d32bba633cc3b0944fd6c7cc1ddecab5090a24e2cee289b3d2be9"
+        }
+      ]
+    },
+    {
+      "id": "victorspoof",
+      "name": "VictorSpoof",
+      "repo": "Victorious93/victorspoof",
+      "applicationId": "com.victorious.spoof",
+      "versionName": "0.2.0",
+      "versionCode": 2,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.1.1-debug",
+      "releaseNotesUrl": "https://github.com/Victorious93/victorspoof/releases/tag/v0.1.1-debug",
+      "publishedAt": "2026-10-31T03:07:07Z",
+      "certSha256": "A4:84:62:2B:7E:86:E1:D9:F8:04:56:6E:B7:89:2D:EE:3C:64:EB:8E:B9:13:9E:04:25:BC:65:F3:EF:D0:FF:EE",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/victorspoof/releases/download/v0.1.1-debug/app-debug.apk",
+          "sizeBytes": 53003548,
+          "sha256": "e6234f5661cd07bd34f685245d894855b2f58c4bf170519b76fd9e0e21cf9125"
+        }
+      ]
+    },
+    {
+      "id": "victortaskbar",
+      "name": "VictorTaskbar",
+      "repo": "Victorious93/victortaskbar",
+      "applicationId": "com.victorious.taskbar",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.1.0-debug",
+      "releaseNotesUrl": "https://github.com/Victorious93/victortaskbar/releases/tag/v0.1.0-debug",
+      "publishedAt": "2026-10-31T03:07:04Z",
+      "certSha256": "4F:58:A5:C5:75:93:5E:10:3B:1F:73:C0:7A:D2:E0:0A:FF:64:57:76:27:71:1B:77:96:79:37:D5:FC:3B:C2:92",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/victortaskbar/releases/download/v0.1.0-debug/app-debug.apk",
+          "sizeBytes": 12387803,
+          "sha256": "4d6578898023fab7718c95b737303cf261c81ae7530428419cc49da5ac61b2ab"
+        }
+      ]
+    },
+    {
+      "id": "pyra-claw",
+      "name": "Pyra Claw",
+      "repo": "Victorious93/pyra-claw",
+      "applicationId": "com.victorious.pyraclaw",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.1.0-debug",
+      "releaseNotesUrl": "https://github.com/Victorious93/pyra-claw/releases/tag/v0.1.0-debug",
+      "publishedAt": "2026-10-31T03:06:25Z",
+      "certSha256": "63:3A:96:07:E2:C6:5E:C7:58:DE:34:CC:B3:81:E4:21:C4:23:A5:18:65:07:F5:B8:8A:DD:97:61:50:15:9A:8C",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/pyra-claw/releases/download/v0.1.0-debug/app-debug.apk",
+          "sizeBytes": 17460418,
+          "sha256": "0bf31266412000c1c65e082c2a6555d2a570180c86a983a18887f2e876aae694"
+        }
+      ]
+    },
+    {
+      "id": "victorgps",
+      "name": "VictorGPS",
+      "repo": "Victorious93/victorgps",
+      "applicationId": "com.victorious.gps",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.1.0-debug",
+      "releaseNotesUrl": "https://github.com/Victorious93/victorgps/releases/tag/v0.1.0-debug",
+      "publishedAt": "2026-10-31T03:06:28Z",
+      "certSha256": "38:AE:B4:F2:B9:A6:40:C5:46:FB:5D:DC:45:EA:79:BE:8E:89:BC:2C:76:9D:3C:87:B6:4B:F9:7A:27:B0:38:49",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/victorgps/releases/download/v0.1.0-debug/app-debug.apk",
+          "sizeBytes": 10410957,
+          "sha256": "adc0d1e29689eef458e13efeed658bbb2f48f408c8484ea24f040182b876592e"
+        }
+      ]
+    },
+    {
+      "id": "matchvictorious",
+      "name": "MatchVictorious",
+      "repo": "Victorious93/matchvictorious",
+      "applicationId": "com.victorious.match",
+      "versionName": "0.11.0",
+      "versionCode": 11,
+      "debugBuild": true,
+      "buildType": "debug",
+      "releaseTag": "v0.1.0-debug",
+      "releaseNotesUrl": "https://github.com/Victorious93/matchvictorious/releases/tag/v0.1.0-debug",
+      "publishedAt": "2026-10-31T03:06:46Z",
+      "certSha256": "65:61:ED:E9:D3:15:42:CD:05:7E:D2:1C:9B:FB:93:60:58:4E:3D:9A:B4:27:6B:9F:F7:29:D3:30:D3:82:D7:CF",
+      "assets": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Victorious93/matchvictorious/releases/download/v0.1.0-debug/app-debug.apk",
+          "sizeBytes": 116096155,
+          "sha256": "09a0ef56c85b7020fc46143a4752eff9a6458386da7aac82f88f2f52066dcfba"
         }
       ]
     }

@@ -67,7 +67,7 @@ Optional: `minSdk`, `buildType` (`debug` | `release`).
 - Uses `GITHUB_TOKEN` with `permissions: contents: write`
 - For each public app in `apps.yml`: Releases API → download APKs → asset digest or `sha256sum` → `aapt2 dump badging` → `apksigner verify --print-certs` → validate → commit if changed
 
-Private apps (VictoryPed, victormodem, etc.) are not covered ($0 public Actions only). victorsms / victorlaunch / victorspoof are now PUBLIC and can be added to apps.yml when desired.
+Private apps (VictoryPed, etc.) are not covered ($0 public Actions only). victorsms, victorlaunch, victorspoof, victortaskbar, pyra-claw, victorgps and matchvictorious are public and listed in apps.yml (Dec 13, 2026).
 
 ## File-Manager applicationId
 

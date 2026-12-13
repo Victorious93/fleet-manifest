@@ -1,0 +1,104 @@
+# Pull-request and main check for Victorious93/fleet-manifest.
+# Cheap on purpose: no Android SDK, no APK downloads. Checks the committed files only.
+# The daily updater (update-manifest.yml) still regenerates the feed.
+
+name: PR check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Schema and config check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate fleet-manifest.json, schema.json and apps.yml
+        run: |
+          set -euo pipefail
+          python3 -m venv /tmp/fmvenv
+          /tmp/fmvenv/bin/pip install -q jsonschema pyyaml
+          /tmp/fmvenv/bin/python - <<'PY'
+          import json, sys
+          import yaml
+          from jsonschema import Draft202012Validator
+
+          errors = []
+
+          # schema.json must be JSON and a valid Draft 2020-12 schema
+          try:
+              schema = json.load(open("schema.json"))
+              Draft202012Validator.check_schema(schema)
+              print("schema.json: valid JSON, valid Draft 2020-12 schema")
+          except Exception as e:
+              print(f"schema.json: FAIL {e}")
+              sys.exit(1)
+
+          # fleet-manifest.json against schema.json
+          try:
+              feed = json.load(open("fleet-manifest.json"))
+              errs = sorted(Draft202012Validator(schema).iter_errors(feed), key=lambda e: list(e.path))
+              if errs:
+                  for e in errs:
+                      errors.append("fleet-manifest.json: " + "/".join(map(str, e.path)) + ": " + e.message)
+              else:
+                  print("fleet-manifest.json: schema OK, apps =", len(feed.get("apps", [])))
+          except Exception as e:
+              errors.append(f"fleet-manifest.json: FAIL {e}")
+              feed = None
+
+          # apps.yml parses; apps list has unique ids and required fields
+          ids = []
+          try:
+              cfg = yaml.safe_load(open("apps.yml"))
+              apps = cfg.get("apps") if isinstance(cfg, dict) else None
+              if not isinstance(apps, list) or not apps:
+                  errors.append("apps.yml: top-level 'apps' must be a non-empty list")
+              else:
+                  for i, entry in enumerate(apps):
+                      if not isinstance(entry, dict):
+                          errors.append(f"apps.yml: apps[{i}] is not a mapping")
+                          continue
+                      for field in ("id", "name", "repo", "asset_globs"):
+                          v = entry.get(field)
+                          if v is None or v == "" or v == []:
+                              errors.append(f"apps.yml: apps[{i}] ({entry.get('id', '?')}) is missing {field}")
+                      globs = entry.get("asset_globs")
+                      if globs is not None and (not isinstance(globs, list) or not all(isinstance(g, str) and g for g in globs)):
+                          errors.append(f"apps.yml: apps[{i}] ({entry.get('id', '?')}) asset_globs must be a list of non-empty strings")
+                      if isinstance(entry.get("id"), str):
+                          ids.append(entry["id"])
+                  dupes = sorted({x for x in ids if ids.count(x) > 1})
+                  if dupes:
+                      errors.append("apps.yml: duplicate ids: " + ", ".join(dupes))
+                  if not dupes:
+                      print(f"apps.yml: parsed, {len(ids)} entries, ids unique")
+          except Exception as e:
+              errors.append(f"apps.yml: FAIL {e}")
+
+          # every app id in the feed exists in apps.yml
+          if isinstance(feed, dict) and ids:
+              known = set(ids)
+              feed_ids = [a.get("id") for a in feed.get("apps", []) if isinstance(a, dict)]
+              missing = sorted({x for x in feed_ids if x not in known})
+              if missing:
+                  errors.append("fleet-manifest.json: app ids not in apps.yml: " + ", ".join(map(str, missing)))
+              fdupes = sorted({x for x in feed_ids if feed_ids.count(x) > 1})
+              if fdupes:
+                  errors.append("fleet-manifest.json: duplicate app ids: " + ", ".join(map(str, fdupes)))
+              if not missing and not fdupes:
+                  print(f"fleet-manifest.json: all {len(feed_ids)} feed app ids exist in apps.yml")
+
+          if errors:
+              for e in errors:
+                  print("ERROR", e)
+              sys.exit(1)
+          print("all checks passed")
+          PY

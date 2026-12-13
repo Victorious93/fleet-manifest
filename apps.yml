@@ -1,8 +1,10 @@
 # Public fleet Android apps polled by update-manifest.yml (Victorious93/fleet-manifest).
-# Private apps (VictoryPed, victormodem, Ebook-Of-Secrets, Wordpress-Client-Pages,
-# VictorMindMap) need a PAT to poll. victorsms / victorlaunch / victorspoof are now PUBLIC and can be added when desired.
+# Private apps (VictoryPed, Ebook-Of-Secrets, Wordpress-Client-Pages,
+# VictorMindMap) need a PAT to poll. victormodem is now public but has no release, so it is not polled.
 # VictorLink64 is intentionally not part of this fleet index.
-# victortaskbar / victortrade have no APK releases yet — omit until they ship one.
+# victortrade is private and has no APK release yet — omit until it ships one.
+# Added Dec 13, 2026 (public, each has a GitHub release with an APK): victorsms, victorlaunch,
+# victorspoof, victortaskbar, pyra-claw, victorgps, matchvictorious.
 #
 # pinnedCertSha256: allow-list of colon-hex SHA-256 cert digests clients may trust for
 # that app. Clients MUST accept a fleet-manifest entry only when its certSha256 is
@@ -92,8 +94,49 @@ apps:
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 
-  # victortaskbar (com.victorious.taskbar) has an MVP scaffold + logo on main but no APK release yet — not polled until it ships an APK.
   # victortrade (com.victorious.trade) is PRIVATE and initial-commit only — not polled (needs PAT + APK release).
+
+  - id: victorsms
+    name: VictorSMS
+    repo: Victorious93/victorsms
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorlaunch
+    name: VictorLaunch
+    repo: Victorious93/victorlaunch
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorspoof
+    name: VictorSpoof
+    repo: Victorious93/victorspoof
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victortaskbar
+    name: VictorTaskbar
+    repo: Victorious93/victortaskbar
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: pyra-claw
+    name: Pyra Claw
+    repo: Victorious93/pyra-claw
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorgps
+    name: VictorGPS
+    repo: Victorious93/victorgps
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: matchvictorious
+    name: MatchVictorious
+    repo: Victorious93/matchvictorious
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
 
   - id: victormindmap
     name: VictorMindMap

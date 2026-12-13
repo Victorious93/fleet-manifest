@@ -67,7 +67,7 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 |-----|---------|------|--------|----------------------|----------------|
 | HackerAI-Commander | `ai.hackerai.companion` | [Victorious93/HackerAI-Commander](https://github.com/Victorious93/HackerAI-Commander) | CI green | Wire config into `IHackerAIService` if still pending | None. `config.export`/`import` #21 MERGED. |
 | Pentest-Swarm-AI | `ai.pentestswarm.companion` | [Victorious93/Pentest-Swarm-AI](https://github.com/Victorious93/Pentest-Swarm-AI) (public Go) | CI green (APK CI on main) | Keep status/backup cascade current if anything pending | None current. |
-| EDL-Commander | `ai.edlcommander.companion` | [Victorious93/EDL-Commander](https://github.com/Victorious93/EDL-Commander) (private Rust) | scaffold / CI | On-device confirm path; Keystore wrapping for backup files | Private repo — Actions billing block **still active**; CI may fail until cleared or repo made public. In-app export with `wrapping:none` refuses Save/Share. #9 MANUAL + #10 envelope+status+backup MERGED. |
+| EDL-Commander | `ai.edlcommander.companion` | [Victorious93/EDL-Commander](https://github.com/Victorious93/EDL-Commander) (public; Kotlin + Rust) | scaffold / CI | On-device confirm path; Keystore wrapping for backup files | Repo is public (checked Dec 13, 2026). In-app export with `wrapping:none` refuses Save/Share. #9 MANUAL + #10 envelope+status+backup MERGED. |
 
 ---
 
@@ -76,7 +76,7 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 | App | Package | Repo | Status | Next concrete action | Known blockers |
 |-----|---------|------|--------|----------------------|----------------|
 | rootforge-os | `ai.rootforge.os` | [Victorious93/rootforge-os](https://github.com/Victorious93/rootforge-os) (public) | CI green | First live link from controller (Don phone test). P1 first target. | None. #82 `node.status.get` + #83 config backup MERGED. |
-| File-Manager | `ai.victorious.filemanager` (rename **LANDED** — confirmed in `app/build.gradle.kts`) | [Victorious93/VictorFiles](https://github.com/Victorious93/VictorFiles) (private) | CI green (stacked PRs merged) | Pin cert on DCA; device test | **Updated Oct 27:** stacked CI PRs (#23/#25/#26) merged; Claude rewrote the README Oct 25 and fixed split-size/paste/copy bugs through #46. No open PRs. Private repo — Actions billing block may still apply. |
+| File-Manager | `ai.victorious.filemanager` (rename **LANDED** — confirmed in `app/build.gradle.kts`) | [Victorious93/VictorFiles](https://github.com/Victorious93/VictorFiles) (public) | CI green (stacked PRs merged) | Pin cert on DCA; device test | **Updated Oct 27:** stacked CI PRs (#23/#25/#26) merged; Claude rewrote the README Oct 25 and fixed split-size/paste/copy bugs through #46. No open PRs. Repo is public (checked Dec 13, 2026). |
 | Victorious-Keyboard | `com.victorious.keyboard` | [Victorious93/Victorious-Keyboard](https://github.com/Victorious93/Victorious-Keyboard) | CI green / merging | Finish remaining media+FM PRs; package rename from florisboard namespace | MANUAL #50 / envelope+status+backup #55 / media+FM-seek #54 on auto-merging path. |
 | Victorious Flash / Distro Installer | `com.victorious.flash.android` (desktop) | [Victorious93/Victorious-Flash](https://github.com/Victorious93/Victorious-Flash) (or victorious-flash) | CI green (desktop) | Device/desktop live bridge test | None. FLEET_BRIDGE #18 MERGED; catalogued on DCA as 12th member. |
 | Victorious Mesh | `com.victorious.mesh` | [Victorious93/Victorious-Mesh](https://github.com/Victorious93/Victorious-Mesh) | CI green | Live mesh with Browser READ edge (`mesh.status` + `mesh.ip` only) | None. #9 status + #10 UNIFIED_BACKUP MERGED. |
@@ -107,7 +107,7 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 | App | Package | Repo | Connection | Status | Next concrete action | Known blockers |
 |-----|---------|------|------------|--------|----------------------|----------------|
 | Pyra Claw | n/a (hardware) | [Victorious93/pyra-claw](https://github.com/Victorious93/pyra-claw) (submodule in victorious-fleet) | HARDWARE → fold to EXTERNAL_NODE | planning / scaffold | Fold into fleet standards; EXTERNAL_NODE contract | Pi5+ESP32 hub. |
-| VictorModem | n/a (hardware; no package yet) | [Victorious93/victormodem](https://github.com/Victorious93/victormodem) (private submodule in victorious-fleet) | HARDWARE | planning / scaffold | Onboard to fleet standards | Private — may be billing-blocked. ESP32-S3 + cellular. Logo exists in fleet-logos. |
+| VictorModem | n/a (hardware; no package yet) | [Victorious93/victormodem](https://github.com/Victorious93/victormodem) (public submodule in victorious-fleet) | HARDWARE | planning / scaffold | Onboard to fleet standards | Repo is public (checked Dec 13, 2026). ESP32-S3 + cellular. Logo exists in fleet-logos. |
 
 ---
 
@@ -124,7 +124,7 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 
 | App | Package | Repo | Connection | Status | Next concrete action | Known blockers |
 |-----|---------|------|------------|--------|----------------------|----------------|
-| VictorOps Zombies | `com.victorious.zombie` | [Victorious93/victorops-zombies](https://github.com/Victorious93/victorops-zombies) (**now PUBLIC**) | NOT_IN_FLEET_REMOTE (game; libGDX+Kotlin) | scaffold (playable slice) | Device test; keep in sync with VictorLink64 built-in version | **Updated Oct 27:** repo is public; scaffold PRs #1–#4 merged (characters, tiered gun upgrades, armor/ammo, TCP hardening + Fortify cooldown fix). Also shipped as a built-in game inside VictorLink64. targetSdk 35 / minSdk 24. |
+| VictorOps Zombies | `com.victorious.zombie` | [Victorious93/victorops-zombies](https://github.com/Victorious93/victorops-zombies) (**now PUBLIC**) | NOT_IN_FLEET_REMOTE (game; Godot 4.7.2, GDScript) | scaffold (playable slice) | Device test; keep in sync with VictorLink64 built-in version | **Updated Oct 27:** repo is public; scaffold PRs #1–#4 merged (characters, tiered gun upgrades, armor/ammo, TCP hardening + Fortify cooldown fix). Also shipped as a built-in game inside VictorLink64. targetSdk 35 / minSdk 24. |
 
 ---
 

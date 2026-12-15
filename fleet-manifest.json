@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T16:29:01Z",
+  "generatedAt": "2026-12-15T01:39:36Z",
   "apps": [
     {
       "id": "droidcommand-ai",
@@ -35,20 +35,20 @@
       "name": "RootForge OS (Android host)",
       "repo": "Victorious93/rootforge-os",
       "applicationId": "ai.rootforge.os.debug",
-      "versionName": "0.3.0-debug",
-      "versionCode": 2,
+      "versionName": "0.3.2-debug",
+      "versionCode": 3,
       "debugBuild": true,
       "buildType": "debug",
-      "releaseTag": "v0.3.1",
-      "releaseNotesUrl": "https://github.com/Victorious93/rootforge-os/releases/tag/v0.3.1",
-      "publishedAt": "2026-10-31T03:09:32Z",
+      "releaseTag": "v0.3.2",
+      "releaseNotesUrl": "https://github.com/Victorious93/rootforge-os/releases/tag/v0.3.2",
+      "publishedAt": "2026-12-14T06:02:47Z",
       "certSha256": "77:7A:C7:00:87:05:A8:B4:B8:93:AC:EF:0E:03:E9:1C:7F:49:52:C9:52:FE:B2:6E:06:D7:90:B9:14:86:64:6F",
       "assets": [
         {
           "abi": "universal",
-          "url": "https://github.com/Victorious93/rootforge-os/releases/download/v0.3.1/rootforge-os-android-debug.apk",
-          "sizeBytes": 18962457,
-          "sha256": "ff6993f3b050af309196c9f9bed3911a83f32e36725c2d648b42bde99392b2ca"
+          "url": "https://github.com/Victorious93/rootforge-os/releases/download/v0.3.2/rootforge-os-android-debug.apk",
+          "sizeBytes": 18962461,
+          "sha256": "cb2346c8cc2480b5569817f53e91c1e1e03df9cfb61644085843aaa8be8bd991"
         }
       ]
     },

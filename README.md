@@ -26,7 +26,7 @@ Fleet APK update feed and status/planning docs for the Victorious fleet. There i
 
 ## What it is
 
-Public index of the latest Android APKs across Don’s Victorious fleet apps: versions, download URLs, content SHA-256, signer cert, and debug/release flags.
+Public index of the latest Android APKs across the Victorious fleet apps: versions, download URLs, content SHA-256, signer cert, and debug/release flags.
 
 **Live URL (GitHub Pages):** https://victorious93.github.io/fleet-manifest/fleet-manifest.json
 
@@ -47,7 +47,7 @@ Only **BOUND_COMPANION** apps share the fleet release cert
 - Pentest-Swarm-AI
 - EDL-Commander
 
-All other apps have empty pins until Don provides them. Do not invent pins.
+All other apps have empty pins until Victorious provides them. Do not invent pins.
 
 ## Schema
 
@@ -99,7 +99,7 @@ Read the live feed at the URL above (or the raw fallback). Clients must apply th
 
 ## Victorious fleet
 
-fleet-manifest is part of the [Victorious Framework](https://victorious-framework.pages.dev), a family of Android and PC tools by Don Victor. **Every app works standalone; fleet integrations are optional** and never required.
+fleet-manifest is part of the [Victorious Framework](https://victorious-framework.pages.dev), a family of Android and PC tools by Victorious. **Every app works standalone; fleet integrations are optional** and never required.
 
 Related: [victorious-fleet](https://github.com/Victorious93/victorious-fleet) (index of all fleet apps), [droidcommand-AI](https://github.com/Victorious93/droidcommand-AI) (fleet controller), [VictorLaunch](https://github.com/Victorious93/victorlaunch) (fleet launcher and theme provider). The full roster lives in [victorious-fleet](https://github.com/Victorious93/victorious-fleet), and live status is in [fleet-manifest](https://github.com/Victorious93/fleet-manifest).
 

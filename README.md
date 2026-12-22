@@ -63,7 +63,7 @@ Optional: `minSdk`, `buildType` (`debug` | `release`).
 
 [`.github/workflows/update-manifest.yml`](.github/workflows/update-manifest.yml):
 
-- Triggers: **daily cron** + **workflow_dispatch** (no PAT / no `repository_dispatch`)
+- Triggers: **hourly cron** (API-only check first; APKs are downloaded only when a release tag or checksum changed), **push** to `apps.yml`, and **workflow_dispatch** for a one-tap manual refresh (no PAT / no `repository_dispatch`)
 - Uses `GITHUB_TOKEN` with `permissions: contents: write`
 - For each public app in `apps.yml`: Releases API → download APKs → asset digest or `sha256sum` → `aapt2 dump badging` → `apksigner verify --print-certs` → validate → commit if changed
 

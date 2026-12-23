@@ -11,6 +11,10 @@
 # non-null AND appears in this list (or the controller pairing table). Empty list =
 # pin unknown / not yet provided — do not invent pins.
 #
+# tag_pattern (optional): a regex; only releases whose tag matches it belong to that app.
+# Used where one repo publishes releases for more than one app (VictorSuite also publishes
+# its companion APKs, tagged companion-<id>-...).
+#
 # BOUND_COMPANION apps (HackerAI-Commander, Pentest-Swarm-AI, EDL-Commander) share the
 # fleet release cert. Other apps stay empty until Victorious provides pins.
 
@@ -37,6 +41,9 @@ apps:
     name: VictorSuite
     repo: Victorious93/VictorSuite
     pinnedCertSha256: []
+    # VictorSuite's repo also publishes companion APK releases (tags companion-<id>-...).
+    # Only its own v<version> releases belong to this entry.
+    tag_pattern: "^v[0-9]"
     asset_globs: ["termux-app_*_*.apk", "*.apk"]
 
   - id: hackerai-commander

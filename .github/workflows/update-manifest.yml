@@ -53,7 +53,7 @@ jobs:
           python3 -m venv /tmp/pcvenv
           /tmp/pcvenv/bin/pip install -q pyyaml
           /tmp/pcvenv/bin/python - <<'PY'
-          import fnmatch, json, os, urllib.request
+          import fnmatch, json, os, re, urllib.request
           import yaml
 
           def out(changed, why):
@@ -67,6 +67,12 @@ jobs:
               raise SystemExit(0)
 
           token = os.environ["GH_TOKEN"]
+
+          def tag_ok(entry, tag):
+              # apps.yml may limit an app to tags matching tag_pattern (a regex). VictorSuite
+              # uses it because its repo also publishes companion APK releases (companion-<id>-...).
+              pat = entry.get("tag_pattern")
+              return True if not pat else re.match(pat, tag) is not None
 
           def gh(url):
               req = urllib.request.Request(url, headers={
@@ -106,12 +112,12 @@ jobs:
               globs = entry.get("asset_globs") or ["*.apk"]
               old = feed_by_id.get(entry["id"])
               try:
-                  releases = gh(f"https://api.github.com/repos/{repo}/releases?per_page=5")
+                  releases = gh(f"https://api.github.com/repos/{repo}/releases?per_page=30")
               except Exception as e:
                   # A flaky API moment is no reason to rebuild; the next hour retries.
                   print(f"warn {repo}: {e}")
                   continue
-              rel = next((r for r in releases if not r.get("draft")), None)
+              rel = next((r for r in releases if not r.get("draft") and tag_ok(entry, r.get("tag_name") or "")), None)
               assets = [a for a in (rel or {}).get("assets", []) if a["name"].lower().endswith(".apk")]
               chosen, seen_abi = [], set()
               for g in globs:
@@ -192,6 +198,12 @@ jobs:
           token = os.environ["GH_TOKEN"]
           aapt2 = os.environ["AAPT2"]
           apksigner = os.environ["APKSIGNER"]
+
+          def tag_ok(entry, tag):
+              # apps.yml may limit an app to tags matching tag_pattern (a regex). VictorSuite
+              # uses it because its repo also publishes companion APK releases (companion-<id>-...).
+              pat = entry.get("tag_pattern")
+              return True if not pat else re.match(pat, tag) is not None
 
           def gh(url):
               req = urllib.request.Request(url, headers={
@@ -275,7 +287,7 @@ jobs:
               globs = entry.get("asset_globs") or ["*.apk"]
               try:
                   releases = gh(
-                      f"https://api.github.com/repos/{owner}/{name}/releases?per_page=5"
+                      f"https://api.github.com/repos/{owner}/{name}/releases?per_page=30"
                   )
               except Exception as e:
                   # Hourly runs make a transient API error likelier; keep the last good
@@ -289,7 +301,7 @@ jobs:
               if not releases:
                   print(f"omit {repo}: no releases")
                   continue
-              rel = next((r for r in releases if not r.get("draft")), None)
+              rel = next((r for r in releases if not r.get("draft") and tag_ok(entry, r.get("tag_name") or "")), None)
               if not rel:
                   print(f"omit {repo}: only drafts")
                   continue

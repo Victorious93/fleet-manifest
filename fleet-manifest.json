@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T09:05:11Z",
+  "generatedAt": "2026-12-23T16:52:47Z",
   "apps": [
     {
       "id": "droidcommand-ai",
@@ -275,14 +275,14 @@
       "buildType": "debug",
       "releaseTag": "debug-latest",
       "releaseNotesUrl": "https://github.com/Victorious93/victorlaunch/releases/tag/debug-latest",
-      "publishedAt": "2026-12-23T09:04:04Z",
+      "publishedAt": "2026-12-23T09:12:45Z",
       "certSha256": "B9:9A:AF:E2:C1:41:8B:5D:64:AA:0D:4B:AC:61:FC:F7:A7:BA:81:44:35:E0:EF:89:E8:AA:55:BE:56:4E:4A:69",
       "assets": [
         {
           "abi": "universal",
           "url": "https://github.com/Victorious93/victorlaunch/releases/download/debug-latest/app-debug.apk",
-          "sizeBytes": 21643695,
-          "sha256": "14fce2f37105a79c73410ed5219ebd48f7fd005b54b0ab96a37abcbb7efe1f56"
+          "sizeBytes": 21643715,
+          "sha256": "03a96e129a02c6ee43ddb7a9903c571267a3bca48755c962d93268c9c96c6a5e"
         }
       ]
     },

@@ -115,7 +115,7 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 
 | App | Package | Repo | Connection | Status | Next concrete action | Known blockers |
 |-----|---------|------|------------|--------|----------------------|----------------|
-| MatchVictorious | `com.victorious.match` | [Victorious93/matchvictorious](https://github.com/Victorious93/matchvictorious) (submodule in victorious-fleet) | SOCIAL | scaffold / planning | Onboard to fleet standards | Dating hub. Logo in fleet-logos. |
+| MatchVictorious | `com.victorious.match` | [Victorious93/matchvictorious](https://github.com/Victorious93/matchvictorious) (submodule in victorious-fleet) | SOCIAL | standalone | None: standalone app with no fleet ties, not in the fleet feed | Dating hub. Logo in fleet-logos. |
 | VictoryPed | `com.victorious.victoryped` | [Victorious93/VictoryPed](https://github.com/Victorious93/VictoryPed) (private submodule in victorious-fleet) | SOCIAL | scaffold / planning | Onboard to fleet standards | Private — may be billing-blocked. Bully breeds. Logo in fleet-logos (`victorpedigree-*`). |
 
 ---

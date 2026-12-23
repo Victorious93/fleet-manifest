@@ -76,12 +76,6 @@ apps:
     pinnedCertSha256: ["9E:A7:B3:14:94:5B:0A:62:97:15:6F:F7:06:E7:0C:0A:B1:B7:24:DE:06:D5:09:9C:A5:12:8A:B4:43:F7:2D:8D"]
     asset_globs: ["*.apk"]
 
-  - id: kyc-auditlab
-    name: KYC AuditLab
-    repo: Victorious93/KYC-AuditLab
-    pinnedCertSha256: []
-    asset_globs: ["*.apk"]
-
   - id: victorious-mesh
     name: Victorious Mesh
     repo: Victorious93/victorious-mesh
@@ -140,11 +134,75 @@ apps:
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 
-  - id: victormindmap
-    name: VictorMindMap
-    repo: Victorious93/VictorMindMap
-    applicationId: com.victorious.mindmap
-    pinnedCertSha256: []   # private repo; fill only after a real, stable release pin exists — do not invent
+# Added Dec 23, 2026 from Victorious's VictorLaunch store picks. Each shows in the store once its repo
+# publishes a GitHub release with an APK; until then the updater logs "omit ... no releases".
+
+  - id: victornotes
+    name: VictorNotes
+    repo: Victorious93/VictorNotes
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorcam
+    name: VictorCam
+    repo: Victorious93/victorcam
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorbase
+    name: VictorBase
+    repo: Victorious93/VictorBase
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorsignal
+    name: VictorSignal
+    repo: Victorious93/VictorSignal
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victortether
+    name: VictorTether
+    repo: Victorious93/VictorTether
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorauth
+    name: VictorAuth
+    repo: Victorious93/VictorAuth
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: shizukuv
+    name: ShizukuV
+    repo: Victorious93/ShizukuV
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: rustdeskv
+    name: RustDeskV
+    repo: Victorious93/rustdeskV
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorious-store
+    name: Victorious Store
+    repo: Victorious93/VictoriousStore
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorious-academy
+    name: Victorious Academy
+    repo: Victorious93/Victorious-Academy
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorious-flash
+    name: Victorious Flash
+    repo: Victorious93/victorious-flash
+    pinnedCertSha256: []
     asset_globs: ["*.apk"]
 
 # ---------------------------------------------------------------------------

@@ -4,7 +4,8 @@
 # VictorLink64 is intentionally not part of this fleet index.
 # victortrade is private and has no APK release yet — omit until it ships one.
 # Added Dec 13, 2026 (public, each has a GitHub release with an APK): victorsms, victorlaunch,
-# victorspoof, victortaskbar, pyra-claw, victorgps, matchvictorious.
+# victorspoof, victortaskbar, pyra-claw, victorgps.
+# MatchVictorious and VictoryPed are standalone apps with no fleet ties (Victorious, Dec 2026), so they are not listed.
 #
 # pinnedCertSha256: allow-list of colon-hex SHA-256 cert digests clients may trust for
 # that app. Clients MUST accept a fleet-manifest entry only when its certSha256 is
@@ -129,12 +130,6 @@ apps:
   - id: victorgps
     name: VictorGPS
     repo: Victorious93/victorgps
-    pinnedCertSha256: []
-    asset_globs: ["*.apk"]
-
-  - id: matchvictorious
-    name: MatchVictorious
-    repo: Victorious93/matchvictorious
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 

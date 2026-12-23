@@ -67,7 +67,7 @@ Optional: `minSdk`, `buildType` (`debug` | `release`).
 - Uses `GITHUB_TOKEN` with `permissions: contents: write`
 - For each public app in `apps.yml`: Releases API → download APKs → asset digest or `sha256sum` → `aapt2 dump badging` → `apksigner verify --print-certs` → validate → commit if changed
 
-Private apps (VictoryPed, etc.) are not covered ($0 public Actions only). victorsms, victorlaunch, victorspoof, victortaskbar, pyra-claw, victorgps and matchvictorious are public and listed in apps.yml (Dec 13, 2026).
+Private apps (VictoryPed, etc.) are not covered ($0 public Actions only). victorsms, victorlaunch, victorspoof, victortaskbar, pyra-claw and victorgps are public and listed in apps.yml (Dec 13, 2026). MatchVictorious is a standalone app with no fleet ties and is not listed.
 
 ## File-Manager applicationId
 

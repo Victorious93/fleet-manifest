@@ -6,6 +6,12 @@
 
 This document is **status and planning** only. The live APK update feed remains [`fleet-manifest.json`](./fleet-manifest.json) on GitHub Pages. Do not treat rows here as installable until Victorious reports phone results.
 
+## Engineering roadmap · 23 December 2026
+
+[Implementation plan and acceptance tests](docs/specs/FLEET_ENGINEERING.md) · [APK report contract](docs/specs/RELEASE_REPORT.md)
+
+Start with release validation, then routing, bot isolation and computer tasks. Track R1–R16 independently of the APK matrix. A consistent report alone cannot promote an app to LIVE.
+
 ## VictorSMS photo sharing
 
 **November 29, 2026 · Android phone verification pending.** The owner chooses which folders a conversation can use. A photo inside a folder with a SEND grant can be handed to VictorSMS as a carrier MMS draft for owner review. Revoking one folder must block fresh requests for that folder while the conversation retains access to its other approved folders.

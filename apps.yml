@@ -2,7 +2,7 @@
 # Private apps (VictoryPed, Ebook-Of-Secrets, Wordpress-Client-Pages,
 # VictorMindMap) need a PAT to poll. victormodem is now public but has no release, so it is not polled.
 # VictorLink64 is intentionally not part of this fleet index.
-# victortrade is private and has no APK release yet — omit until it ships one.
+# victortrade is private: listed below at Victorious's Dec 24 pick, skipped by the updater until public with an APK release.
 # Added Dec 13, 2026 (public, each has a GitHub release with an APK): victorsms, victorlaunch,
 # victorspoof, victortaskbar, pyra-claw, victorgps.
 # MatchVictorious and VictoryPed are standalone apps with no fleet ties (Victorious, Dec 2026), so they are not listed.
@@ -95,8 +95,6 @@ apps:
     applicationId: com.victorious.mango
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
-
-  # victortrade (com.victorious.trade) is PRIVATE and initial-commit only — not polled (needs PAT + APK release).
 
   - id: victorsms
     name: VictorSMS
@@ -211,6 +209,62 @@ apps:
   - id: victorious-flash
     name: Victorious Flash
     repo: Victorious93/victorious-flash
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+# Added Dec 24, 2026 from Victorious's VictorLaunch fleet-list picks. VictorLaunch shows each as
+# Coming soon until its repo publishes a GitHub release with an APK and the feed lists it.
+
+  - id: victorroot
+    name: VictorRoot
+    repo: Victorious93/VictorRoot
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victordrax
+    name: VictorDrax
+    repo: Victorious93/victordrax
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorrecovery-companion
+    name: VictorRecovery Companion
+    repo: Victorious93/VictorRecovery-Companion
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: fleet-guide
+    name: Fleet Guide
+    repo: Victorious93/Fleet-Guide
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victormindmap
+    name: VictorMindMap
+    repo: Victorious93/VictorMindMap
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victortrade
+    name: VictorTrade
+    repo: Victorious93/victortrade
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorcharge
+    name: VictorCharge
+    repo: Victorious93/VictorCharge
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
+  - id: victorbreach
+    name: VictorBreach
+    repo: Victorious93/VictorBreach
+    # private repo: the GITHUB_TOKEN updater skips it until the repo is public
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 

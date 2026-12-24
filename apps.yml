@@ -175,6 +175,15 @@ apps:
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 
+  - id: victorbots
+    name: VictorBots
+    repo: Victorious93/VictorBots
+    # applicationId com.victorious.bots. Releases come from its manual release.yml (production key, draft
+    # release); the feed lists it once a published release has an APK. Added Dec 24, 2026.
+    applicationId: com.victorious.bots
+    pinnedCertSha256: []
+    asset_globs: ["*.apk"]
+
   - id: shizukuv
     name: ShizukuV
     repo: Victorious93/ShizukuV

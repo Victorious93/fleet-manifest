@@ -102,3 +102,6 @@ jobs:
               sys.exit(1)
           print("all checks passed")
           PY
+
+      - name: Exercise Android release report validator
+        run: python3 -m unittest discover -s tests -p 'test_release.py' -v

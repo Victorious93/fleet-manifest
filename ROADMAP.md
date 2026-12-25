@@ -148,6 +148,23 @@ git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.
 | SOCIAL | MatchVictorious, VictoryPed |
 | Policy hold | KYC-AuditLab / IdentityShield |
 
+## Victorious Continuity
+
+Planned · 2026-12-24 · Cross-device work across Android and VictorLinux. Existing release gates and priorities still apply. Track implementation and physical-device evidence separately from this plan.
+
+| Phase | Owners and deliverable | Acceptance check |
+| --- | --- | --- |
+| 1. Trust and pairing | DroidCommand owns the “Who shares what” view and grants. VictorLinux manages concurrent workers. Victorious Mesh supports direct Android peers and optional network transport. | Pair two phones and a PC, allow files in one direction, deny SMS, revoke one peer and reconnect. The other peer keeps its own grants. Repeat phone to phone with the PC off. |
+| 2. Everyday sharing | VictorFiles and VictorLinux handle drag-and-drop and selected documents. Victorious Keyboard handles text and image clips. DroidCommand filters notifications by app and destination. | Deliver once to the chosen peer after a link interruption. Suppress private clips, one-time codes and hidden notifications. |
+| 3. Continue a task | Victorious Browser hands off a tab or playback position. VictorFiles tracks document revisions. VictorSMS offers drafts and notification replies for phone review. DroidCommand coordinates pending tasks. | Resume on one selected target. Decline a draft, reject expired requests and prevent duplicate execution after reconnect. |
+| 4. Screens and media | RustDeskV and VictorLinux share input and test a phone as a second display. VictorCam evaluates opt-in video and microphone sessions. VictorLaunch exposes media controls and optional coordinated locking. | Verify view-only isolation, independent media consent, local stop and release of held keys on disconnect. |
+| 5. AI work | VictorBots prepares approved conversation context. DroidCommand and VictorLinux use VictorRoute to suggest eligible models and workers for automation, development workspaces and Training Center jobs. | Explain exclusions, transfer a synthetic checkpoint once and recover from a lost acknowledgment without running a second job. |
+| 6. Browser access and diagnostics | VictorLinux offers a paired local web dashboard. DroidCommand and Victorious Mesh explain discovery, trust, permission and transport failures. | Start read-only, revoke an active session and diagnose a blocked route without exposing secrets or changing firewall rules. |
+
+Start with phase 1. Each later feature requires its own grant and a verified transport. Keep standalone operation available with sharing off. Pairing alone grants no data access. Scope each grant by peer, direction, capability and expiry. Enforce it at the source, log redacted decisions and invalidate outstanding requests on revocation. Never inherit root, shell, sending or capture privileges. Require no cloud relay or wireless debugging for the local path.
+
+Use TwinDesk’s [multi-device design](https://github.com/InukaAsith/TwinDesk/blob/HEAD/docs/multi-device.md), [Android peers](https://github.com/InukaAsith/TwinDesk/blob/HEAD/docs/android-peer.md) and [ReZume](https://github.com/InukaAsith/TwinDesk/blob/HEAD/docs/rezume.md) as design references. Implement independently in existing projects. Review GPLv3 compatibility before any code reuse.
+
 ---
 
 *Generated for Fleet Orchestrator · Oct 20, 2026 · README/status sync Oct 27, 2026 · Do not merge release keys. Victorious phone reports gate LIVE.*

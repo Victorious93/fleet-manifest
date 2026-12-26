@@ -2,6 +2,20 @@
 
 Approved direction, 26 December 2026. Extend [fleet engineering](FLEET_ENGINEERING.md) R3, R4 and R9–R11. Keep release validation first. This is a plan with a scoring tool. No phone results have been collected.
 
+## Project roadmaps · 26 December 2026
+
+[Memory guard #575](https://github.com/Victorious93/droidcommand-AI/pull/575), [GGUF cache estimates #576](https://github.com/Victorious93/droidcommand-AI/pull/576) and the [comparison kit #31](https://github.com/Victorious93/fleet-manifest/pull/31) merged. The first Prompt Lab exercises check exact answers. They do not validate network isolation, physical memory use or the full trial protocol. See each linked change for its live review and merge status.
+
+| Project | Roadmap in the change | Acceptance focus |
+| --- | --- | --- |
+| Droidcommand-AI | [docs/AI_TRAINING_CENTER.md](https://github.com/Victorious93/droidcommand-AI/pull/581/files) | Scored warm prompts and session comparisons |
+| VictorLinux / VictorRoute | [docs/FLEET_REMAINING_WORK.md](https://github.com/Victorious93/VictorLinux/pull/239/files) | Eligible workers, pinned routes and disconnect recovery |
+| VictorSMS | [ROADMAP.md](https://github.com/Victorious93/victorsms/pull/222/files) | Persona portability and supervised drafts |
+| VictorBots | [docs/ROADMAP.md](https://github.com/Victorious93/VictorBots/pull/183/files) | Isolation and Gateway policy |
+| VictorFiles | [ROADMAP.md](https://github.com/Victorious93/VictorFiles/pull/102/files) | Cited answers and revocation |
+| VictorLaunch | [ROADMAP.md](https://github.com/Victorious93/victorlaunch/pull/236/files) | Explicit quick actions in Spaces |
+| Victorious Academy | [docs/Curriculum-Build-Lab.md](https://github.com/Victorious93/Victorious-Academy/pull/58/files) | Reproducible benchmark lessons |
+
 ## Delivery order and acceptance checks
 
 1. **Droidcommand-AI** · Extend Model Shelf and Training Center. [First memory guard changes](https://github.com/Victorious93/droidcommand-AI/pull/575). Pass malformed-file, low-memory, cancel, restart and successful retry tests. Surface estimated versus measured memory. Confirm no network fallback.

@@ -8,7 +8,7 @@ This document is **status and planning** only. The live APK update feed remains 
 
 ## Mobile AI · 26 December 2026
 
-[Delivery order, acceptance checks and comparison kit](docs/specs/MOBILE_AI.md) for Android and VictorLinux. Physical-device evidence is pending.
+[Delivery order, acceptance checks and comparison kit](docs/specs/MOBILE_AI.md) for Android and VictorLinux. [Project roadmap index](docs/specs/MOBILE_AI.md#project-roadmaps--26-december-2026) covers Training Center, VictorRoute, messaging, files, launcher and curriculum work. The RAM checks and trial kit are merged. Physical-device evidence is pending.
 
 ## Engineering roadmap · 23 December 2026
 

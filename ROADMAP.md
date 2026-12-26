@@ -6,6 +6,10 @@
 
 This document is **status and planning** only. The live APK update feed remains [`fleet-manifest.json`](./fleet-manifest.json) on GitHub Pages. Do not treat rows here as installable until Victorious reports phone results.
 
+## Mobile AI · 26 December 2026
+
+[Delivery order, acceptance checks and comparison kit](docs/specs/MOBILE_AI.md) for Android and VictorLinux. Physical-device evidence is pending.
+
 ## Engineering roadmap · 23 December 2026
 
 [Implementation plan and acceptance tests](docs/specs/FLEET_ENGINEERING.md) · [APK report contract](docs/specs/RELEASE_REPORT.md)

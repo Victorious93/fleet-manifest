@@ -30,6 +30,8 @@ These are engineering targets. Only the R1 report validator has an initial imple
 
 ## Models, messaging and voice
 
+[Project roadmap index](MOBILE_AI.md#project-roadmaps--26-december-2026) covers Training Center, VictorRoute, messaging, files, launcher and curriculum work. The RAM checks and trial kit are merged. Physical-device evidence is pending.
+
 | ID and owner | Work | Acceptance |
 |---|---|---|
 | R9 · VictorLinux and DroidCommand | Benchmark [Tessera](https://github.com/kindlingai/tessera) against existing llama.cpp Vulkan and HIP where supported. Verify AMD gfx1030 separately. Compare PocketPal model library and Cactus mobile inference. Review Model Optimizer only for supported hardware. | Fix model, quantization, prompts and context. Record load time, first token, tokens/s, peak RAM and VRAM, battery, quality, long-context failures and concurrency. Publish unsupported results and keep working defaults. |

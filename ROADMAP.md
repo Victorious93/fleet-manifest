@@ -36,6 +36,15 @@ Start with release validation, then routing, bot isolation and computer tasks. T
 git clone --recurse-submodules https://github.com/Victorious93/victorious-fleet.git
 ```
 
+## Standing documentation rule
+
+Whenever you add a feature, add new code, or merge a PR that changes behavior in a fleet repo, you MUST:
+
+1. Update that repo's README to mirror the change, so a reader knows what the project does now.
+2. Record the change for the Fleet Guide handbook (the offline fleet to-do manual maintained by the Fleet Guide bot), so the handbook stays current.
+
+This applies to every active fleet repo and to new repos added to the fleet. Each repo carries the same rule in its agent guidance files (AGENTS.md, and CLAUDE.md or CONTRIBUTING.md where present).
+
 ## Global notes
 
 | Note | Detail |

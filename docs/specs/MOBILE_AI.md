@@ -59,3 +59,24 @@ python3 -m unittest discover -s tools/mobile_ai
 ```
 
 Publish the configuration and redacted counts with reproduction steps. Exclude personal identifiers, real messages, prompts from private workloads and file paths. Report ties, unknowns and failures.
+
+
+## Competitive audit follow-through · 28 December 2026
+
+Owner-approved direction: independently improve the Victorious apps based on a 50-product documentation review (mobile assistants, private clients, bot workspaces and adjacent agent tools). This review is not a physical benchmark. Keep the above delivery order and the [Fleet engineering gates](FLEET_ENGINEERING.md); these are grouped references, not 50 new PRs or new schedulers.
+
+- [DroidCommand proposal #600](https://github.com/Victorious93/droidcommand-AI/pull/600) uses its existing rival roadmap, Pilot, Training Center, Activity and private PC milestones. Its CI and merge must be verified.
+- [VictorBots #199](https://github.com/Victorious93/VictorBots/pull/199) proposes roadmap follow-through plus a bounded, local preview of selected approved bot/project memory before a chat send; 85 focused synthetic JVM checks passed locally before PR, Android CI pending at time of writing. It changes no retrieval, transport, grants or approvals. Verify live PR state before reporting.
+
+| Order | Accountable owner | Remaining acceptance |
+| --- | --- | --- |
+| 1 | VictorBots, DroidCommand, VictorSMS, VictorLinux | Synthetic draft decline and revocation (no carrier send), real paired-worker PC checksum, no duplicate receipt. |
+| 2 | DroidCommand | Private Talk to PC and Pilot: explicit destination, interruption/reconnect/cancel and verified outcome; no public voice bridge. |
+| 3 | DroidCommand and VictorRoute | The existing six-task evaluation, real-device backend/memory/thermal evidence, owner-selected model; PC training only via VictorLinux and separate approval. |
+| 4 | VictorBots | Inert persona imports, scoped memory, provenance/compare, versioned recipe preview; no imported grants. |
+| 5 | VictorBots and VictorLinux | Typed workflow proposals, role-isolated jobs, durable receipts; one coordinator; never replay uncertain side effects. |
+| 6 | DroidCommand, VictorFiles and VictorBots | Actual retrieved passage citations and reviewed static output artifacts; no arbitrary script execution or unauthorized sharing. |
+| 7 | VictorBots | Strict per-bot daily cap only when a defensible provider maximum and durable atomic reservation are proven. Existing threshold is not a full billing cap. |
+| 8 | Owning repos | Accessibility, signed preview and real-device acceptance before optional engines or more integrations. |
+
+This section coordinates only. No runtime schema, manifest feed, version, release or premises about hardware have changed. Never rewrite an in-flight agent's source or weaken CI; use the owning repository roadmaps as the live implementation status.

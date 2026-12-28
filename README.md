@@ -18,7 +18,7 @@
 
 ---
 
-Fleet APK update feed and status/planning docs for the Victorious fleet. There is no app to build: the authoritative feed is [`fleet-manifest.json`](fleet-manifest.json) and the status board is [`ROADMAP.md`](ROADMAP.md).
+Fleet APK update feed and status/planning docs for the Victorious fleet. There is no app to build: the authoritative feed is [`fleet-manifest.json`](fleet-manifest.json) and the status board is [`ROADMAP.md`](ROADMAP.md). The [mobile AI comparison protocol](docs/specs/MOBILE_AI.md) coordinates the approved competitive review and links to each owning repo.
 
 <p align="center"><a href="https://victorious93.github.io/fleet-manifest/"><strong>Home</strong></a> | <a href="https://victorious93.github.io/fleet-manifest/shop/"><strong>Shop</strong></a></p>
 

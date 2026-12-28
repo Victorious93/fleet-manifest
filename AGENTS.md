@@ -16,6 +16,7 @@ Shared fleet standard: [victorious-fleet CLAUDE.md](https://github.com/Victoriou
 Concrete work an agent can pick up. Re-check the default branch, open pull requests, and these sources before starting, because another agent may already be on the item.
 
 - Open issue #15 Verify conversation-scoped VictorSMS photo sharing and folder revocation on Android
+- 2026-12-28: Cross-repo competitive review follow-through lives in `docs/specs/MOBILE_AI.md`; inspect linked owning PRs before starting a new task. Fleet Guide handoff: roadmap only, no new package/release or hardware acceptance.
 
 ## Fleet rules for coding agents
 

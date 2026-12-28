@@ -2,7 +2,13 @@
 
 23 December 2026 · [Status matrix](../../ROADMAP.md) · [Ownership decision](https://github.com/Victorious93/victorious-fleet/blob/main/docs/architecture/ADR-001-control-plane.md)
 
-These are engineering targets. Only the R1 report validator has an initial implementation. Every other row is planned. Keep each app usable independently. Work in its source repository and cite the row ID in the PR. Record the tested revision, device or environment, measurements, failures and rollback path before changing status. Only phone evidence can promote an APK to LIVE.
+These are engineering targets. R1 and R2 are in progress. Keep each app usable independently. Work in its source repository and cite the row ID in the PR. Record the tested revision, device or environment, measurements, failures and rollback path before changing status. Only phone evidence can promote an APK to LIVE.
+
+## Release evidence · 27 December 2026
+
+- R1 · [Validator](../../scripts/check_release.py) and [regression CI](../../.github/workflows/pr-check.yml) merged. Trusted producers and current required-check verification remain open.
+- R2 · [VictorFiles #96](https://github.com/Victorious93/VictorFiles/pull/96) merged after [API 34 smoke, unit, build and lint checks](https://github.com/Victorious93/VictorFiles/actions/runs/51471909621). Install and cold-start failures now stop the monkey run.
+- R2 · Track [DroidCommand #599](https://github.com/Victorious93/droidcommand-AI/pull/599) for emulator artifact identity, [VictorSMS #237](https://github.com/Victorious93/victorsms/pull/237) for connected test evidence and [VictorBots #198](https://github.com/Victorious93/VictorBots/pull/198) for build revision and digest. Confirm each CI verdict and merge before counting coverage. No physical-device promotion follows from these checks.
 
 ## Start here
 

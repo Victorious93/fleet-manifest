@@ -36,3 +36,7 @@ Concrete work an agent can pick up. Re-check the default branch, open pull reque
 - Merged, or still open and why
 - What was tested, and what was not tested
 - Claims labeled [Certain], [Likely], or [Guessing]
+
+## Changelog
+
+- 2026-12-30 — Victorious: updated the Victor2FA repository address in apps.yml and README. Fleet id and Android app id unchanged. Fleet Guide: record that the repository is now Victorious93/Victor2FA.

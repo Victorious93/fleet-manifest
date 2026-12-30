@@ -169,9 +169,9 @@ apps:
 
   - id: victorauth
     name: Victor2FA
-    repo: Victorious93/VictorAuth
+    repo: Victorious93/Victor2FA
     # Shown as Victor2FA since Dec 30, 2026. The id and applicationId com.victorious.victorauth stay the same.
-    # The repo address keeps working after the GitHub repo is renamed, because GitHub redirects the old name.
+    # The GitHub repo was renamed from VictorAuth to Victor2FA on Dec 30, 2026.
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 

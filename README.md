@@ -103,6 +103,8 @@ fleet-manifest is part of the [Victorious Framework](https://victorious-framewor
 
 Related: [victorious-fleet](https://github.com/Victorious93/victorious-fleet) (index of all fleet apps), [droidcommand-AI](https://github.com/Victorious93/droidcommand-AI) (fleet controller), [VictorLaunch](https://github.com/Victorious93/victorlaunch) (fleet launcher and theme provider). The full roster lives in [victorious-fleet](https://github.com/Victorious93/victorious-fleet), and live status is in [fleet-manifest](https://github.com/Victorious93/fleet-manifest).
 
+The [Victor2FA](https://github.com/Victorious93/Victor2FA) GitHub repository was renamed from VictorAuth on December 30, 2026. `apps.yml` uses the new repository address. Its fleet id and Android app id remain unchanged so existing installs and integrations keep working.
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep changes focused, match the existing code style, never commit secrets or release keys, and keep any fleet integration optional so the app still works on its own. Open a PR against the default branch and wait for CI to pass.

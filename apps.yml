@@ -168,8 +168,10 @@ apps:
     asset_globs: ["*.apk"]
 
   - id: victorauth
-    name: VictorAuth
+    name: Victor2FA
     repo: Victorious93/VictorAuth
+    # Shown as Victor2FA since Dec 30, 2026. The id and applicationId com.victorious.victorauth stay the same.
+    # The repo address keeps working after the GitHub repo is renamed, because GitHub redirects the old name.
     pinnedCertSha256: []
     asset_globs: ["*.apk"]
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:19:47Z",
+  "generatedAt": "2026-12-31T22:12:10Z",
   "apps": [
     {
       "id": "droidcommand-ai",
@@ -349,28 +349,6 @@
           "url": "https://github.com/Victorious93/victortaskbar/releases/download/v0.1.0-debug/app-debug.apk",
           "sizeBytes": 12387803,
           "sha256": "4d6578898023fab7718c95b737303cf261c81ae7530428419cc49da5ac61b2ab"
-        }
-      ]
-    },
-    {
-      "id": "pyra-claw",
-      "name": "Pyra Claw",
-      "repo": "Victorious93/pyra-claw",
-      "applicationId": "com.victorious.pyraclaw",
-      "versionName": "0.1.0",
-      "versionCode": 1,
-      "debugBuild": true,
-      "buildType": "debug",
-      "releaseTag": "v0.1.0-debug",
-      "releaseNotesUrl": "https://github.com/Victorious93/pyra-claw/releases/tag/v0.1.0-debug",
-      "publishedAt": "2026-10-31T03:06:25Z",
-      "certSha256": "63:3A:96:07:E2:C6:5E:C7:58:DE:34:CC:B3:81:E4:21:C4:23:A5:18:65:07:F5:B8:8A:DD:97:61:50:15:9A:8C",
-      "assets": [
-        {
-          "abi": "universal",
-          "url": "https://github.com/Victorious93/pyra-claw/releases/download/v0.1.0-debug/app-debug.apk",
-          "sizeBytes": 17460418,
-          "sha256": "0bf31266412000c1c65e082c2a6555d2a570180c86a983a18887f2e876aae694"
         }
       ]
     },

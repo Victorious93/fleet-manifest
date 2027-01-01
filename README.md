@@ -116,3 +116,5 @@ This repository does not include a LICENSE file yet, so no license is granted be
 ## Security checks
 
 `.github/workflows/security-scan.yml` scans for committed secrets (gitleaks, full git history) and known-vulnerable dependencies (osv-scanner, plus direct Gradle dependencies) on every pull request, on pushes to `main` and weekly. It is report-only: findings show as warnings and in the run summary, with secret values redacted, and never block a merge.
+
+[VictorKVM and Pyra Claw hardware plans](ROADMAP.md#portable-console-and-phone-integration) are tracked separately from APK delivery.

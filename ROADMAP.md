@@ -125,7 +125,8 @@ This applies to every active fleet repo and to new repos added to the fleet. Eac
 
 | App | Package | Repo | Connection | Status | Next concrete action | Known blockers |
 |-----|---------|------|------------|--------|----------------------|----------------|
-| Pyra Claw | n/a (hardware) | [Victorious93/pyra-claw](https://github.com/Victorious93/pyra-claw) (submodule in victorious-fleet) | HARDWARE → fold to EXTERNAL_NODE | planning / scaffold | Fold into fleet standards; EXTERNAL_NODE contract | Pi5+ESP32 hub. |
+| VictorKVM | n/a (appliance) | [Victorious93/VictorKVM](https://github.com/Victorious93/VictorKVM) | HARDWARE | Private server preview | [Portable console, recovery and permissions](https://github.com/Victorious93/VictorKVM/blob/main/ROADMAP.md) | Zero 2 W target. Physical acceptance pending. |
+| Pyra Claw | `com.victorious.pyraclaw` (companion) | [Victorious93/pyra-claw](https://github.com/Victorious93/pyra-claw) | HARDWARE / EXTERNAL_NODE | Pi 5 and classic ESP32 previews built | Verify wake, power isolation and Phone Rack | [Catalog](https://github.com/Victorious93/VictorBridge/blob/main/catalog/README.md#pyra-claw-hardware-downloads). Bench tests pending. |
 | VictorModem | n/a (hardware; no package yet) | [Victorious93/victormodem](https://github.com/Victorious93/victormodem) (public submodule in victorious-fleet) | HARDWARE | planning / scaffold | Onboard to fleet standards | Repo is public (checked Dec 13, 2026). ESP32-S3 + cellular. Logo exists in fleet-logos. |
 
 ---
@@ -157,7 +158,7 @@ This applies to every active fleet repo and to new repos added to the fleet. Eac
 | NOT_IN_FLEET_REMOTE | VictorLink64, VictorOps Zombies |
 | TERMUX_IPC | VictorSuite |
 | HOST_PROCESS_TOOL | BakerPi-Installer |
-| HARDWARE | Pyra Claw, VictorModem |
+| HARDWARE | Pyra Claw, VictorKVM, VictorModem |
 | SOCIAL | MatchVictorious, VictoryPed |
 | Policy hold | KYC-AuditLab / IdentityShield |
 
@@ -181,3 +182,7 @@ Use TwinDesk’s [multi-device design](https://github.com/InukaAsith/TwinDesk/bl
 ---
 
 *Generated for Fleet Orchestrator · Oct 20, 2026 · README/status sync Oct 27, 2026 · Do not merge release keys. Victorious phone reports gate LIVE.*
+
+## Portable console and phone integration
+
+[VictorKVM roadmap](https://github.com/Victorious93/VictorKVM/blob/main/ROADMAP.md) tracks the shared contract. Keep hardware outside the APK feed. Validate server isolation and independent identities before desktop access, then console and boot media. [VictorLinux](https://github.com/Victorious93/VictorLinux/blob/main/docs/raspberry-pi.md) owns job scheduling and Control Center. Pyra Claw owns approved wake and per-port power. RustDeskV owns screen sessions. Require explicit approval for each capability and test revocation, stale state and loss of the private route before deployment.
